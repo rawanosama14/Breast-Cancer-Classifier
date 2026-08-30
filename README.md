@@ -53,12 +53,3 @@ pip install pandas numpy scikit-learn lightgbm joblib streamlit
 2. **Run the prediction app:**
 ```python
 python "breast cancer/app.py"
-
-```
-
-
-
-
-حطي الكود ده في ملف `README.md` داخل المستودع الخاص بالمشروع، واضغطي **Commit changes** وهيظهر البروجيكت بشكله الاحترافي والمنظم جداً!
-
-```
